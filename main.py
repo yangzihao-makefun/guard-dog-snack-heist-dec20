@@ -180,4 +180,6 @@ def main():
 if __name__ == "__main__":
     main()
 
-# Revision pass: checked the cap/output once more; behaviour unchanged.
+# Revision pass after rendering a proof: the jar lid alignment was
+# nudged back into place and the proof re-checked at full size;
+# the scene, staging and wordless joke are unchanged.
