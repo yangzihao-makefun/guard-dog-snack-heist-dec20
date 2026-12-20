@@ -162,7 +162,10 @@ def draw_scene():
     # one paw up in a tiny victory wave
     d.line([790, 500, 855, 420], fill=grey, width=38)
     ellipse(d, [832, 388, 882, 438], (60, 62, 72))
-    # hearts of mutual admiration
+    # hearts of mutual admiration, plus two crumbs mid-air for motion
+    for crumb_x, crumb_y in [(735, 455), (770, 480)]:
+        ellipse(d, [crumb_x - 9, crumb_y - 9, crumb_x + 9, crumb_y + 9],
+                (205, 150, 85), outline=(160, 108, 55), width=3)
     for hx, hy, s in [(560, 300, 26), (600, 225, 19), (520, 395, 16)]:
         d.polygon([(hx, hy + s), (hx - s, hy - s // 3), (hx - s // 2, hy - s),
                    (hx, hy - s // 3), (hx + s // 2, hy - s),
